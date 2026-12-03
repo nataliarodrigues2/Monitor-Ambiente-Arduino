@@ -4,6 +4,9 @@ Natália Syperreck Rodrigues
 
 Atividade prática de Sistemas Embarcados
 
+[Assistir ao vídeo demonstrativo](circuito.mp4)
+
+
 ## Objetivo
 
 Monitorar a luminosidade, o movimento e a temperatura de um ambiente. O Arduino usa um LED como luz de apoio no escuro e como sinal de movimento. Um buzzer piezo emite um alerta quando a temperatura chega a 35 °C.
