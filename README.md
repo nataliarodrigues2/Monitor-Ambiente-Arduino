@@ -36,9 +36,12 @@ O Monitor Serial, configurado em 9600 baud, mostra a temperatura, a leitura do L
 | LED | Ânodo ligado a D8 por um resistor de 1 kΩ e cátodo ligado ao GND. |
 | Buzzer piezo | Terminal positivo em D9 e terminal negativo em GND. |
 
+[Ver esquema elétrico em PDF](img/esquema.png)
+
+
 ## Montagem no Tinkercad
 
-![Circuito do monitor de ambiente com os sensores e atuadores identificados](imagens/circuito.jpg)
+![Circuito do monitor de ambiente com os sensores e atuadores identificados](img/circuito.png)
 
 ## Custo estimado
 
