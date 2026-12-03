@@ -11,6 +11,9 @@ Atividade prática de Sistemas Embarcados
 
 Monitorar a luminosidade, o movimento e a temperatura de um ambiente. O Arduino usa um LED como luz de apoio no escuro e como sinal de movimento. Um buzzer piezo emite um alerta quando a temperatura chega a 35 °C.
 
+**Exemplo prático:** imagine uma garagem à noite. Quando escurece, o LED acende para ajudar a enxergar. Se alguém passar pela entrada, o sensor de movimento faz o LED piscar enquanto detecta a passagem. Já se a garagem esquentar e chegar a 35 °C, o buzzer apita para avisar.
+
+
 ## Componentes
 
 | Tipo | Componentes |
