@@ -43,6 +43,9 @@ O Monitor Serial, configurado em 9600 baud, mostra a temperatura, a leitura do L
 
 ![Circuito do monitor de ambiente com os sensores e atuadores identificados](img/circuito.png)
 
+[Abrir o circuito no Tinkercad](https://www.tinkercad.com/things/63P5L97fpBw-alarme-de-ambiente-pratica?sharecode=SjjvchsrDv1OCV_0ZGztlU0kl7xZMl-ElMhwjT7KLBk)
+
+
 ## Custo estimado
 
 O custo estimado da montagem física é de **R$ 120**, considerando a placa, os sensores, os atuadores, a protoboard, os resistores e os jumpers.
