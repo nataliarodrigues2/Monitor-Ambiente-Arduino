@@ -17,6 +17,9 @@ Monitorar a luminosidade, o movimento e a temperatura de um ambiente. O Arduino 
 | Atuadores | 1 LED vermelho e 1 buzzer piezo |
 | Montagem | 1 protoboard, 1 resistor de 1 kΩ, 1 resistor de 10 kΩ e jumpers |
 
+![Componentes utilizados no projeto](img/componentes.png)
+
+
 ## Funcionamento
 
 - **Luminosidade:** sem movimento, o LED fica aceso quando a leitura do LDR está abaixo de 350 e apaga quando a leitura chega a 350 ou mais. Esse valor é a leitura analógica do Arduino, em uma escala de 0 a 1023.
